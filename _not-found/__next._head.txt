@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[74640,["/propozice-interoil-next/_next/static/chunks/0a80bw1p~i83u.js"],"ViewportBoundary"]
+3:I[74640,["/propozice-interoil-next/_next/static/chunks/0a80bw1p~i83u.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"INTEROIL, a.s. — Člen skupiny ČNES, akciová společnost od roku 1994, Braškov"}],["$","meta","1",{"name":"description","content":"INTEROIL, a.s. (IČ 61858765) — akciová společnost se základním kapitálem 75 mil. Kč, založena 27. září 1994. Člen skupiny ČNES vedle ČNES dopravní stavby, PKB, SILNICE TS a AUTODRÁB. Sídlo v Braškově u Kladna."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"L7yvjISCMVKHVkboe8kpJ"}
